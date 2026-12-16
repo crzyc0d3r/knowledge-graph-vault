@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="548" height="908" viewBox="0 0 548 908" role="img" aria-labelledby="title description">
+  <title id="title">A personal knowledge graph in Markdown · Architecture and data flow</title>
+  <desc id="description">Mock sources email / calendar / meeting transcript → Ingest vault/ingest.py (SourceRecord). Ingest vault/ingest.py → Entity files People / Organizations Projects / Topics (extend, don't overwrite). Ingest vault/ingest.py → Ledger _ledger.jsonl (append). Ledger _ledger.jsonl → Today builder vault/today.py. Today builder vault/today.py → Today.md. Entity files People / Organizations Projects / Topics → Graph traversal vault/graph.py. Graph traversal vault/graph.py → Brief query/brief.py. Brief query/brief.py → Compiled brief role, recent log, open items, backlinks.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="i-code" class="glyph"><path d="M14 12 3 24l11 12m20-24 11 12-11 12M29 6 19 42"/></g>
+    <g id="i-db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
+    <g id="i-file" class="glyph"><path d="M4 10h16l5 6h19v25H4ZM4 22h40M12 31h13"/></g>
+    <g id="i-graph" class="glyph"><path d="m12 13 13 11-14 12m14-12 11-15M25 24l12 11"/><circle cx="10" cy="11" r="6"/><circle cx="25" cy="24" r="6"/><circle cx="38" cy="8" r="5"/><circle cx="9" cy="38" r="5"/><circle cx="39" cy="37" r="6"/></g>
+    <g id="i-search" class="glyph"><circle cx="20" cy="20" r="15"/><path d="M31 31l13 13M13 21l4 4 10-11"/></g>
+  </defs>
+  <rect x="1" y="1" width="546" height="906" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M265.5,99.07 C265.5,120.9 265.5,146.67 265.5,168.8" class="edge-bg"/><path d="M265.5,99.07 C265.5,120.9 265.5,146.67 265.5,168.8" class="edge"/><polygon class="arrow" points="269.1,168.5 265.5,178.8 261.89,168.5"/></g>
+    <g class="gray"><path d="M224.6,259.47 C217.82,266.61 211.16,274.28 205.5,282 189.95,303.2 175.92,328.43 164.69,351.04" class="edge-bg"/><path d="M224.6,259.47 C217.82,266.61 211.16,274.28 205.5,282 189.95,303.2 175.92,328.43 164.69,351.04" class="edge"/><polygon class="arrow" points="168.04,352.4 160.3,360.1 161.55,349.26"/></g>
+    <g class="gray"><path d="M319.12,259.25 C326.93,266.21 334.39,273.87 340.5,282 358.35,305.77 371.4,336.29 380.2,361.83" class="edge-bg"/><path d="M319.12,259.25 C326.93,266.21 334.39,273.87 340.5,282 358.35,305.77 371.4,336.29 380.2,361.83" class="edge"/><polygon class="arrow" points="383.52,360.41 383.31,371.32 376.67,362.65"/></g>
+    <g class="gray"><path d="M394.5,451.77 C394.5,465.31 394.5,480.88 394.5,495.44" class="edge-bg"/><path d="M394.5,451.77 C394.5,465.31 394.5,480.88 394.5,495.44" class="edge"/><polygon class="arrow" points="398.1,495.33 394.5,505.63 390.89,495.33"/></g>
+    <g class="gray"><path d="M394.5,586.3 C394.5,597.75 394.5,610.51 394.5,622.55" class="edge-bg"/><path d="M394.5,586.3 C394.5,597.75 394.5,610.51 394.5,622.55" class="edge"/><polygon class="arrow" points="398.1,622.5 394.5,632.8 390.89,622.5"/></g>
+    <g class="gray"><path d="M137.5,463.47 C137.5,474.01 137.5,485.18 137.5,495.8" class="edge-bg"/><path d="M137.5,463.47 C137.5,474.01 137.5,485.18 137.5,495.8" class="edge"/><polygon class="arrow" points="141.1,495.61 137.5,505.91 133.89,495.61"/></g>
+    <g class="gray"><path d="M137.5,586.3 C137.5,596.53 137.5,607.81 137.5,618.69" class="edge-bg"/><path d="M137.5,586.3 C137.5,596.53 137.5,607.81 137.5,618.69" class="edge"/><polygon class="arrow" points="141.1,618.4 137.5,628.7 133.89,618.4"/></g>
+    <g class="gray"><path d="M137.5,709.27 C137.5,719.39 137.5,730.63 137.5,741.74" class="edge-bg"/><path d="M137.5,709.27 C137.5,719.39 137.5,730.63 137.5,741.74" class="edge"/><polygon class="arrow" points="141.1,741.42 137.5,751.72 133.89,741.42"/></g>
+    <g class="ink"><rect class="node" x="112.5" y="0" width="306" height="99" rx="14"/><circle class="well" cx="143.5" cy="49.5" r="20"/><use xlink:href="#i-file" transform="translate(130.3,36.3) scale(.55)"/><text x="286.5" y="32.5" class="main">Mock sources</text><text x="286.5" y="55.5" class="sub">email / calendar / meeting</text><text x="286.5" y="78.5" class="sub">transcript</text></g>
+    <g class="blue"><rect class="node" x="162.5" y="183" width="206" height="76" rx="14"/><circle class="well" cx="193.5" cy="221" r="20"/><use xlink:href="#i-code" transform="translate(180.3,207.8) scale(.55)"/><text x="286.5" y="215.5" class="main">Ingest</text><text x="286.5" y="238.5" class="sub">vault/ingest.py</text></g>
+    <g class="green"><rect class="node" x="0" y="364" width="275" height="99" rx="14"/><circle class="well" cx="31" cy="413.5" r="20"/><use xlink:href="#i-db" transform="translate(17.8,400.3) scale(.55)"/><text x="158.5" y="396.5" class="main">Entity files</text><text x="158.5" y="419.5" class="sub">People / Organizations</text><text x="158.5" y="442.5" class="sub">Projects / Topics</text></g>
+    <g class="green"><rect class="node" x="302" y="375.5" width="185" height="76" rx="14"/><circle class="well" cx="333" cy="413.5" r="20"/><use xlink:href="#i-db" transform="translate(319.8,400.3) scale(.55)"/><text x="415.5" y="408" class="main">Ledger</text><text x="415.5" y="431" class="sub">_ledger.jsonl</text></g>
+    <g class="blue"><rect class="node" x="293" y="510.01" width="203" height="76" rx="14"/><circle class="well" cx="324" cy="548.01" r="20"/><use xlink:href="#i-code" transform="translate(310.8,534.81) scale(.55)"/><text x="415.5" y="542.51" class="main">Today builder</text><text x="415.5" y="565.51" class="sub">vault/today.py</text></g>
+    <g class="blue"><rect class="node" x="313" y="637.01" width="163" height="68" rx="14"/><circle class="well" cx="344" cy="671.01" r="20"/><use xlink:href="#i-file" transform="translate(330.8,657.81) scale(.55)"/><text x="415.5" y="677.01" class="main">Today.md</text></g>
+    <g class="blue"><rect class="node" x="33" y="510.01" width="209" height="76" rx="14"/><circle class="well" cx="64" cy="548.01" r="20"/><use xlink:href="#i-graph" transform="translate(50.8,534.81) scale(.55)"/><text x="158.5" y="542.51" class="main">Graph traversal</text><text x="158.5" y="565.51" class="sub">vault/graph.py</text></g>
+    <g class="blue"><rect class="node" x="37.5" y="633.01" width="200" height="76" rx="14"/><circle class="well" cx="68.5" cy="671.01" r="20"/><use xlink:href="#i-search" transform="translate(55.3,657.81) scale(.55)"/><text x="158.5" y="665.51" class="main">Brief</text><text x="158.5" y="688.51" class="sub">query/brief.py</text></g>
+    <g class="green"><rect class="node" x="6" y="756.01" width="263" height="99" rx="14"/><circle class="well" cx="37" cy="805.51" r="20"/><use xlink:href="#i-check" transform="translate(23.8,792.31) scale(.55)"/><text x="158.5" y="788.51" class="main">Compiled brief</text><text x="158.5" y="811.51" class="sub">role, recent log,</text><text x="158.5" y="834.51" class="sub">open items, backlinks</text></g>
+    <g class="gray"><rect class="pill" x="269.5" y="126" width="129" height="30" rx="10"/><text x="334" y="146.6" class="badge">SourceRecord</text></g>
+    <g class="gray"><rect class="pill" x="209.5" y="286" width="125" height="51" rx="10"/><text x="272" y="306.6" class="badge">extend, don't</text><text x="272" y="327.6" class="badge">overwrite</text></g>
+    <g class="gray"><rect class="pill" x="375.73" y="296.5" width="81" height="30" rx="10"/><text x="416.23" y="317.1" class="badge">append</text></g>
+  </g>
+</svg>
