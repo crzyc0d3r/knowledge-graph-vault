@@ -1,10 +1,6 @@
-# knowledge-graph-vault
+# A personal knowledge graph in Markdown
 
-A small, from-scratch demonstration of a *personal knowledge graph* vault:
-a local, plain-Markdown store where incoming events (emails, calendar
-invites, meeting notes) are decomposed into the people, organizations,
-projects, and topics they touch, and each of those entities accumulates
-its own history over time.
+Build a local knowledge graph from sample messages, calendar invitations and meeting notes. The vault stores people, organizations, projects and topics as Markdown files, updating each entity’s history as events arrive.
 
 ## Why
 
@@ -67,17 +63,7 @@ knowledge-graph-vault/
 
 ## How the pieces fit together
 
-```mermaid
-flowchart LR
-    A[Mock sources\nemail / calendar / meeting transcript] -->|SourceRecord| B[Ingest\nvault/ingest.py]
-    B -->|extend, don't overwrite| C[(Entity files\nPeople / Organizations\nProjects / Topics)]
-    B -->|append| D[(Ledger\n_ledger.jsonl)]
-    D --> E[Today builder\nvault/today.py]
-    E --> F[Today.md]
-    C --> G[Graph traversal\nvault/graph.py]
-    G --> H[Brief\nquery/brief.py]
-    H --> I[Compiled brief\nrole, recent log,\nopen items, backlinks]
-```
+![A personal knowledge graph in Markdown · Architecture and data flow](docs/architecture.svg)
 
 ## Try it
 
